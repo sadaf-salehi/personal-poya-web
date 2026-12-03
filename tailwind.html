@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sadaf Poya Salehi - Personal Portfolio">
+    <title>Sadaf Poya Salehi | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: "#17243a",
+                        accent: "#4169e1",
+                        muted: "#8490a3",
+                        soft: "#f3f5fa",
+                        pale: "#edf1ff"
+                    },
+                    fontFamily: {
+                        sans: ["DM Sans", "Arial", "sans-serif"],
+                        display: ["Playfair Display", "Georgia", "serif"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-[#f5f7fc] font-sans leading-relaxed text-[#26324a]">
+
+    <!-- Header and Navigation -->
+    <header id="top" class="sticky top-0 z-10 bg-white shadow-[0_3px_15px_rgba(23,36,58,0.05)]">
+        <nav class="container mx-auto flex min-h-[85px] w-[90%] max-w-[1150px] flex-col items-center justify-between gap-3 py-[18px] min-[901px]:flex-row min-[901px]:gap-[25px] min-[901px]:py-0">
+
+            <a href="#top" class="shrink-0 font-display text-[30px] font-bold text-navy">
+                Sadaf<span class="text-accent">.</span>
+            </a>
+
+            <ul class="flex flex-wrap items-center justify-center gap-x-[18px] gap-y-[10px] min-[901px]:justify-end min-[901px]:gap-x-5 min-[901px]:gap-y-2">
+                <li><a href="#home" class="text-[12px] font-semibold text-[#536078] transition hover:text-accent min-[381px]:text-[13px]">Home</a></li>
+                <li><a href="#about" class="text-[12px] font-semibold text-[#536078] transition hover:text-accent min-[381px]:text-[13px]">About</a></li>
+                <li><a href="#education" class="text-[12px] font-semibold text-[#536078] transition hover:text-accent min-[381px]:text-[13px]">Education</a></li>
+                <li><a href="#skills" class="text-[12px] font-semibold text-[#536078] transition hover:text-accent min-[381px]:text-[13px]">Skills</a></li>
+                <li><a href="#languages" class="text-[12px] font-semibold text-[#536078] transition hover:text-accent min-[381px]:text-[13px]">Languages</a></li>
+                <li><a href="#interests" class="text-[12px] font-semibold text-[#536078] transition hover:text-accent min-[381px]:text-[13px]">Interests</a></li>
+                <li><a href="#projects" class="text-[12px] font-semibold text-[#536078] transition hover:text-accent min-[381px]:text-[13px]">Projects</a></li>
+                <li><a href="#contact" class="text-[12px] font-semibold text-[#536078] transition hover:text-accent min-[381px]:text-[13px]">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="container mx-auto flex min-h-[570px] w-[90%] max-w-[1150px] flex-col-reverse flex-wrap items-center justify-between gap-[35px] pb-[55px] pt-[55px] text-center min-[601px]:gap-[55px] min-[601px]:py-[75px] min-[601px]:text-left min-[901px]:flex-row">
+
+            <div class="flex-[1_1_450px]">
+                <p class="mb-5 text-[12px] font-bold tracking-[2px] text-accent">
+                    WELCOME TO MY PORTFOLIO
+                </p>
+
+                <h1 class="mb-[15px] font-display text-[33px] leading-[1.2] text-navy min-[381px]:text-[38px] min-[601px]:text-[55px]">
+                    Hello, I'm <span class="text-accent">Sadaf</span>
+                </h1>
+
+                <h2 class="mb-5 text-[17px] font-semibold text-[#52617b] min-[601px]:text-[20px]">
+                    Aspiring Web Designer &amp; Creative Learner
+                </h2>
+
+                <p class="mb-[30px] max-w-[560px] text-[14px] leading-[1.9] text-[#758198] min-[601px]:text-[15px]">
+                    I am a motivated learner interested in web design,
+                    technology, business, healthcare, and creativity.
+                    I enjoy developing practical skills and turning
+                    ideas into meaningful projects.
+                </p>
+
+                <div class="flex flex-wrap items-center justify-center gap-[15px] min-[601px]:justify-start">
+                    <a href="#projects" class="inline-block rounded-[7px] border border-accent bg-accent px-[25px] py-[13px] text-[14px] font-semibold text-white transition hover:-translate-y-[3px] hover:border-[#273c75] hover:bg-[#273c75]">
+                        View My Work
+                    </a>
+
+                    <a href="#contact" class="inline-block rounded-[7px] border border-accent px-[25px] py-[13px] text-[14px] font-semibold text-accent transition hover:-translate-y-[3px] hover:bg-accent hover:text-white">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex flex-[1_1_300px] items-center justify-center">
+                <div class="w-full max-w-[310px] rounded-[18px] border border-[#e8ecf5] bg-white px-[25px] py-[35px] text-center shadow-[0_12px_35px_rgba(23,36,58,0.08)]">
+
+                    <div class="mx-auto mb-[22px] h-[155px] w-[155px] overflow-hidden rounded-full border-[6px] border-[#e7edff]">
+                        <img
+                            src="https://plus.unsplash.com/premium_photo-1661683490607-9bb92f1bdb7b?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                            alt="Profile portrait"
+                            class="h-full w-full object-cover"
+                        >
+                    </div>
+
+                    <h3 class="mb-[5px] font-display text-[22px] text-navy">
+                        Sadaf Poya Salehi
+                    </h3>
+
+                    <p class="text-[13px] text-[#7185c5]">
+                        Aspiring Web Designer
+                    </p>
+
+                    <div class="mx-auto my-5 h-[3px] w-[55px] rounded-full bg-accent"></div>
+
+                    <p class="text-[13px] italic text-muted">
+                        Learning today, creating tomorrow.
+                    </p>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="scroll-mt-[90px] bg-white py-[65px] min-[601px]:py-[90px]">
+            <div class="container mx-auto w-[90%] max-w-[1150px]">
+
+                <div class="mb-[35px] text-center min-[601px]:mb-[55px]">
+                    <p class="mb-3 text-[12px] font-bold tracking-[2px] text-[#7185c5]">
+                        GET TO KNOW ME
+                    </p>
+                    <h2 class="font-display text-[30px] leading-[1.3] text-navy min-[601px]:text-[38px]">
+                        About <span class="text-accent">Me</span>
+                    </h2>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-[30px] min-[601px]:gap-[55px]">
+
+                    <div class="flex-[1_1_350px]">
+                        <img
+                            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&auto=format&fit=crop"
+                            alt="Web development workspace"
+                            class="h-[260px] w-full rounded-[15px] object-cover shadow-[0_10px_30px_rgba(23,36,58,0.08)] min-[601px]:h-[350px]"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="flex-[1_1_400px]">
+                        <h3 class="mb-5 font-display text-[24px] text-navy min-[601px]:text-[27px]">
+                            A Little About Myself
+                        </h3>
+
+                        <p class="mb-[15px] text-[14px] leading-[1.9] text-[#758198]">
+                            Hello! I'm Sadaf Poya Salehi, a creative
+                            and motivated learner with interests in
+                            web design, technology, healthcare,
+                            business, and digital creativity.
+                        </p>
+
+                        <p class="mb-[15px] text-[14px] leading-[1.9] text-[#758198]">
+                            My educational background includes
+                            Nursing at Abu Ali Sina Balkhi Institute
+                            of Health Sciences and studies in
+                            Economics at Kabul University.
+                        </p>
+
+                        <p class="mb-[15px] text-[14px] leading-[1.9] text-[#758198]">
+                            I am currently developing my practical
+                            skills in HTML, CSS, Flexbox, WordPress,
+                            graphic design, and digital tools.
+                        </p>
+
+                        <p class="mb-[15px] text-[14px] leading-[1.9] text-[#758198]">
+                            I believe that continuous learning,
+                            curiosity, and creativity can open
+                            new opportunities. My goal is to
+                            gain experience and create useful
+                            and meaningful work.
+                        </p>
+
+                        <a href="#contact" class="mt-[10px] inline-block text-[14px] font-bold text-accent hover:text-[#273c75]">
+                            Let's Connect
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="scroll-mt-[90px] bg-soft py-[65px] min-[601px]:py-[90px]">
+            <div class="container mx-auto w-[90%] max-w-[1150px]">
+
+                <div class="mb-[35px] text-center min-[601px]:mb-[55px]">
+                    <p class="mb-3 text-[12px] font-bold tracking-[2px] text-[#7185c5]">
+                        MY ACADEMIC JOURNEY
+                    </p>
+                    <h2 class="font-display text-[30px] leading-[1.3] text-navy min-[601px]:text-[38px]">
+                        Education &amp; <span class="text-accent">Learning Journey</span>
+                    </h2>
+                    <p class="mt-3 text-[14px] text-muted">
+                        My educational journey and continuous learning.
+                    </p>
+                </div>
+
+                <div class="relative mx-auto flex w-full max-w-[850px] flex-col gap-[18px] min-[601px]:w-[95%] min-[601px]:gap-[25px]">
+                    <div class="absolute bottom-[15px] left-[14px] top-[15px] w-[2px] bg-[#d5defa] min-[601px]:left-[17px]"></div>
+
+                    <article class="relative flex items-start gap-3 min-[601px]:gap-[25px]">
+                        <div class="relative z-[1] h-[30px] w-[30px] shrink-0 rounded-full border-[5px] border-[#e4eaff] bg-accent min-[601px]:h-9 min-[601px]:w-9 min-[601px]:border-[6px]"></div>
+                        <div class="flex flex-1 flex-col items-start gap-[10px] rounded-[12px] border border-[#e8eaf0] bg-white p-5 shadow-[0_5px_20px_rgba(23,36,58,0.05)] transition hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(23,36,58,0.09)] min-[601px]:flex-row min-[601px]:gap-[25px] min-[601px]:p-[25px]">
+                            <span class="min-w-0 pt-[3px] text-[13px] font-bold text-accent min-[601px]:min-w-[105px]">2019</span>
+                            <div class="flex-1">
+                                <span class="mb-2 inline-block text-[10px] font-bold tracking-[1px] text-muted">HIGH SCHOOL</span>
+                                <h3 class="mb-2 font-display text-[18px] text-navy min-[601px]:text-[20px]">Sar Asiab Girls High School</h3>
+                                <p class="mb-3 text-[13px] text-muted">Completed secondary education with excellent academic results.</p>
+                                <div class="text-[13px] text-[#536078]">Academic Achievement: <strong class="text-accent">98.02%</strong></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="relative flex items-start gap-3 min-[601px]:gap-[25px]">
+                        <div class="relative z-[1] h-[30px] w-[30px] shrink-0 rounded-full border-[5px] border-[#e4eaff] bg-accent min-[601px]:h-9 min-[601px]:w-9 min-[601px]:border-[6px]"></div>
+                        <div class="flex flex-1 flex-col items-start gap-[10px] rounded-[12px] border border-[#e8eaf0] bg-white p-5 shadow-[0_5px_20px_rgba(23,36,58,0.05)] transition hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(23,36,58,0.09)] min-[601px]:flex-row min-[601px]:gap-[25px] min-[601px]:p-[25px]">
+                            <span class="min-w-0 pt-[3px] text-[13px] font-bold text-accent min-[601px]:min-w-[105px]">NURSING</span>
+                            <div class="flex-1">
+                                <span class="mb-2 inline-block text-[10px] font-bold tracking-[1px] text-muted">HEALTH SCIENCES</span>
+                                <h3 class="mb-2 font-display text-[18px] text-navy min-[601px]:text-[20px]">Abu Ali Sina Balkhi Institute</h3>
+                                <p class="mb-3 text-[13px] text-muted">Institute of Health Sciences.</p>
+                                <div class="text-[13px] text-[#536078]">Qualification: <strong class="text-accent">Graduate in Nursing</strong></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="relative flex items-start gap-3 min-[601px]:gap-[25px]">
+                        <div class="relative z-[1] h-[30px] w-[30px] shrink-0 rounded-full border-[5px] border-[#e4eaff] bg-accent min-[601px]:h-9 min-[601px]:w-9 min-[601px]:border-[6px]"></div>
+                        <div class="flex flex-1 flex-col items-start gap-[10px] rounded-[12px] border border-[#e8eaf0] bg-white p-5 shadow-[0_5px_20px_rgba(23,36,58,0.05)] transition hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(23,36,58,0.09)] min-[601px]:flex-row min-[601px]:gap-[25px] min-[601px]:p-[25px]">
+                            <span class="min-w-0 pt-[3px] text-[13px] font-bold text-accent min-[601px]:min-w-[105px]">2020</span>
+                            <div class="flex-1">
+                                <span class="mb-2 inline-block text-[10px] font-bold tracking-[1px] text-muted">UNIVERSITY EDUCATION</span>
+                                <h3 class="mb-2 font-display text-[18px] text-navy min-[601px]:text-[20px]">Kabul University</h3>
+                                <p class="mb-3 text-[13px] text-muted">Field of Study: Economics.</p>
+                                <div class="text-[13px] text-[#536078]">Academic Status: <strong class="text-accent">Student</strong></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="relative flex items-start gap-3 min-[601px]:gap-[25px]">
+                        <div class="relative z-[1] h-[30px] w-[30px] shrink-0 rounded-full border-[5px] border-[#e4eaff] bg-accent min-[601px]:h-9 min-[601px]:w-9 min-[601px]:border-[6px]"></div>
+                        <div class="flex flex-1 flex-col items-start gap-[10px] rounded-[12px] border border-[#e8eaf0] bg-white p-5 shadow-[0_5px_20px_rgba(23,36,58,0.05)] transition hover:-translate-y-1 hover:shadow-[0_10px_25px_rgba(23,36,58,0.09)] min-[601px]:flex-row min-[601px]:gap-[25px] min-[601px]:p-[25px]">
+                            <span class="min-w-0 pt-[3px] text-[13px] font-bold text-accent min-[601px]:min-w-[105px]">CURRENT</span>
+                            <div class="flex-1">
+                                <span class="mb-2 inline-block text-[10px] font-bold tracking-[1px] text-muted">PROFESSIONAL DEVELOPMENT</span>
+                                <h3 class="mb-2 font-display text-[18px] text-navy min-[601px]:text-[20px]">Web Development</h3>
+                                <p class="mb-3 text-[13px] text-muted">Independent learning and practical projects.</p>
+                                <div class="text-[13px] text-[#536078]">Learning: <strong class="text-accent">HTML, CSS, Flexbox &amp; WordPress</strong></div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="scroll-mt-[90px] bg-white py-[65px] min-[601px]:py-[90px]">
+            <div class="container mx-auto w-[90%] max-w-[1150px]">
+
+                <div class="mb-[35px] text-center min-[601px]:mb-[55px]">
+                    <p class="mb-3 text-[12px] font-bold tracking-[2px] text-[#7185c5]">MY KNOWLEDGE AND ABILITIES</p>
+                    <h2 class="font-display text-[30px] text-navy min-[601px]:text-[38px]">My <span class="text-accent">Skills</span></h2>
+                </div>
+
+                <div class="flex flex-wrap items-stretch justify-center gap-[15px] min-[601px]:gap-[22px]">
+
+                    <article class="max-w-full flex-[1_1_220px] rounded-[12px] border border-[#e8ecf5] bg-[#f8f9fd] px-6 py-7 transition hover:-translate-y-[5px] hover:border-[#cbd7ff] hover:bg-white hover:shadow-[0_10px_25px_rgba(23,36,58,0.07)] min-[601px]:max-w-[270px]">
+                        <div class="mb-5 text-[13px] font-bold text-accent">01</div>
+                        <h3 class="mb-[10px] font-display text-[21px] text-navy">HTML</h3>
+                        <p class="text-[13px] leading-[1.7] text-muted">Building structured web pages.</p>
+                    </article>
+
+                    <article class="max-w-full flex-[1_1_220px] rounded-[12px] border border-[#e8ecf5] bg-[#f8f9fd] px-6 py-7 transition hover:-translate-y-[5px] hover:border-[#cbd7ff] hover:bg-white hover:shadow-[0_10px_25px_rgba(23,36,58,0.07)] min-[601px]:max-w-[270px]">
+                        <div class="mb-5 text-[13px] font-bold text-accent">02</div>
+                        <h3 class="mb-[10px] font-display text-[21px] text-navy">CSS</h3>
+                        <p class="text-[13px] leading-[1.7] text-muted">Styling and designing web pages.</p>
+                    </article>
+
+                    <article class="max-w-full flex-[1_1_220px] rounded-[12px] border border-[#e8ecf5] bg-[#f8f9fd] px-6 py-7 transition hover:-translate-y-[5px] hover:border-[#cbd7ff] hover:bg-white hover:shadow-[0_10px_25px_rgba(23,36,58,0.07)] min-[601px]:max-w-[270px]">
+                        <div class="mb-5 text-[13px] font-bold text-accent">03</div>
+                        <h3 class="mb-[10px] font-display text-[21px] text-navy">Flexbox</h3>
+                        <p class="text-[13px] leading-[1.7] text-muted">Creating flexible page layouts.</p>
+                    </article>
+
+                    <article class="max-w-full flex-[1_1_220px] rounded-[12px] border border-[#e8ecf5] bg-[#f8f9fd] px-6 py-7 transition hover:-translate-y-[5px] hover:border-[#cbd7ff] hover:bg-white hover:shadow-[0_10px_25px_rgba(23,36,58,0.07)] min-[601px]:max-w-[270px]">
+                        <div class="mb-5 text-[13px] font-bold text-accent">04</div>
+                        <h3 class="mb-[10px] font-display text-[21px] text-navy">WordPress</h3>
+                        <p class="text-[13px] leading-[1.7] text-muted">Learning website creation and management.</p>
+                    </article>
+
+                    <article class="max-w-full flex-[1_1_220px] rounded-[12px] border border-[#e8ecf5] bg-[#f8f9fd] px-6 py-7 transition hover:-translate-y-[5px] hover:border-[#cbd7ff] hover:bg-white hover:shadow-[0_10px_25px_rgba(23,36,58,0.07)] min-[601px]:max-w-[270px]">
+                        <div class="mb-5 text-[13px] font-bold text-accent">05</div>
+                        <h3 class="mb-[10px] font-display text-[21px] text-navy">Microsoft Excel</h3>
+                        <p class="text-[13px] leading-[1.7] text-muted">Working with spreadsheets and data.</p>
+                    </article>
+
+                    <article class="max-w-full flex-[1_1_220px] rounded-[12px] border border-[#e8ecf5] bg-[#f8f9fd] px-6 py-7 transition hover:-translate-y-[5px] hover:border-[#cbd7ff] hover:bg-white hover:shadow-[0_10px_25px_rgba(23,36,58,0.07)] min-[601px]:max-w-[270px]">
+                        <div class="mb-5 text-[13px] font-bold text-accent">06</div>
+                        <h3 class="mb-[10px] font-display text-[21px] text-navy">Adobe Photoshop</h3>
+                        <p class="text-[13px] leading-[1.7] text-muted">Exploring graphic design and image editing.</p>
+                    </article>
+
+                    <article class="max-w-full flex-[1_1_220px] rounded-[12px] border border-[#e8ecf5] bg-[#f8f9fd] px-6 py-7 transition hover:-translate-y-[5px] hover:border-[#cbd7ff] hover:bg-white hover:shadow-[0_10px_25px_rgba(23,36,58,0.07)] min-[601px]:max-w-[270px]">
+                        <div class="mb-5 text-[13px] font-bold text-accent">07</div>
+                        <h3 class="mb-[10px] font-display text-[21px] text-navy">Adobe Illustrator</h3>
+                        <p class="text-[13px] leading-[1.7] text-muted">Learning creative graphic design.</p>
+                    </article>
+
+                    <article class="max-w-full flex-[1_1_220px] rounded-[12px] border border-[#e8ecf5] bg-[#f8f9fd] px-6 py-7 transition hover:-translate-y-[5px] hover:border-[#cbd7ff] hover:bg-white hover:shadow-[0_10px_25px_rgba(23,36,58,0.07)] min-[601px]:max-w-[270px]">
+                        <div class="mb-5 text-[13px] font-bold text-accent">08</div>
+                        <h3 class="mb-[10px] font-display text-[21px] text-navy">Business</h3>
+                        <p class="text-[13px] leading-[1.7] text-muted">Interested in business and entrepreneurship.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Languages Section -->
+        <section id="languages" class="scroll-mt-[90px] bg-soft py-[65px] min-[601px]:py-[90px]">
+            <div class="container mx-auto w-[90%] max-w-[1150px]">
+
+                <div class="mb-[35px] text-center min-[601px]:mb-[55px]">
+                    <p class="mb-3 text-[12px] font-bold tracking-[2px] text-[#7185c5]">COMMUNICATION &amp; CULTURE</p>
+                    <h2 class="font-display text-[30px] text-navy min-[601px]:text-[38px]">My <span class="text-accent">Languages</span></h2>
+                    <p class="mt-3 text-[14px] text-muted">Languages that connect me with people and opportunities.</p>
+                </div>
+
+                <div class="flex flex-col items-center justify-center gap-[25px] min-[601px]:flex-row min-[601px]:flex-wrap min-[601px]:items-stretch">
+
+                    <article class="w-full max-w-full flex-[1_1_230px] rounded-[12px] border border-[#e8eaf0] bg-white p-7 shadow-[0_5px_20px_rgba(23,36,58,0.05)] transition hover:-translate-y-[5px] hover:shadow-[0_10px_25px_rgba(23,36,58,0.09)] min-[601px]:max-w-[350px]">
+                        <div class="mb-[25px] flex items-center justify-between">
+                            <span class="text-[13px] font-bold text-muted">01</span>
+                            <span class="flex h-[45px] w-[45px] items-center justify-center rounded-[10px] bg-pale text-[14px] font-bold text-accent">PS</span>
+                        </div>
+                        <h3 class="mb-[5px] font-display text-[22px] text-navy">Pashto</h3>
+                        <p class="mb-5 text-[14px] text-muted">Native Language</p>
+                        <div class="mb-3 h-[7px] w-full overflow-hidden rounded-[10px] bg-[#e9edf5]">
+                            <div class="h-full w-full rounded-[10px] bg-accent"></div>
+                        </div>
+                        <span class="text-[13px] font-bold text-accent">Native</span>
+                    </article>
+
+                    <article class="w-full max-w-full flex-[1_1_230px] rounded-[12px] border border-[#e8eaf0] bg-white p-7 shadow-[0_5px_20px_rgba(23,36,58,0.05)] transition hover:-translate-y-[5px] hover:shadow-[0_10px_25px_rgba(23,36,58,0.09)] min-[601px]:max-w-[350px]">
+                        <div class="mb-[25px] flex items-center justify-between">
+                            <span class="text-[13px] font-bold text-muted">02</span>
+                            <span class="flex h-[45px] w-[45px] items-center justify-center rounded-[10px] bg-pale text-[14px] font-bold text-accent">DR</span>
+                        </div>
+                        <h3 class="mb-[5px] font-display text-[22px] text-navy">Dari</h3>
+                        <p class="mb-5 text-[14px] text-muted">Fluent Communication</p>
+                        <div class="mb-3 h-[7px] w-full overflow-hidden rounded-[10px] bg-[#e9edf5]">
+                            <div class="h-full w-full rounded-[10px] bg-accent"></div>
+                        </div>
+                        <span class="text-[13px] font-bold text-accent">Fluent</span>
+                    </article>
+
+                    <article class="w-full max-w-full flex-[1_1_230px] rounded-[12px] border border-[#e8eaf0] bg-white p-7 shadow-[0_5px_20px_rgba(23,36,58,0.05)] transition hover:-translate-y-[5px] hover:shadow-[0_10px_25px_rgba(23,36,58,0.09)] min-[601px]:max-w-[350px]">
+                        <div class="mb-[25px] flex items-center justify-between">
+                            <span class="text-[13px] font-bold text-muted">03</span>
+                            <span class="flex h-[45px] w-[45px] items-center justify-center rounded-[10px] bg-pale text-[14px] font-bold text-accent">EN</span>
+                        </div>
+                        <h3 class="mb-[5px] font-display text-[22px] text-navy">English</h3>
+                        <p class="mb-5 text-[14px] text-muted">Currently Improving</p>
+                        <div class="mb-3 h-[7px] w-full overflow-hidden rounded-[10px] bg-[#e9edf5]">
+                            <div class="h-full w-[65%] rounded-[10px] bg-accent"></div>
+                        </div>
+                        <span class="text-[13px] font-bold text-accent">Intermediate</span>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Interests Section -->
+        <section id="interests" class="scroll-mt-[90px] bg-white py-[65px] min-[601px]:py-[90px]">
+            <div class="container mx-auto w-[90%] max-w-[1150px]">
+
+                <div class="mb-[35px] text-center min-[601px]:mb-[55px]">
+                    <p class="mb-3 text-[12px] font-bold tracking-[2px] text-[#7185c5]">THINGS I ENJOY</p>
+                    <h2 class="font-display text-[30px] text-navy min-[601px]:text-[38px]">My <span class="text-accent">Interests</span></h2>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-[15px]">
+                    <div class="rounded-[30px] border border-[#dfe6ff] bg-pale px-[23px] py-[13px] text-[13px] font-semibold text-accent transition hover:-translate-y-[3px] hover:bg-accent hover:text-white">Technology</div>
+                    <div class="rounded-[30px] border border-[#dfe6ff] bg-pale px-[23px] py-[13px] text-[13px] font-semibold text-accent transition hover:-translate-y-[3px] hover:bg-accent hover:text-white">Web Design</div>
+                    <div class="rounded-[30px] border border-[#dfe6ff] bg-pale px-[23px] py-[13px] text-[13px] font-semibold text-accent transition hover:-translate-y-[3px] hover:bg-accent hover:text-white">Business</div>
+                    <div class="rounded-[30px] border border-[#dfe6ff] bg-pale px-[23px] py-[13px] text-[13px] font-semibold text-accent transition hover:-translate-y-[3px] hover:bg-accent hover:text-white">Content Creation</div>
+                    <div class="rounded-[30px] border border-[#dfe6ff] bg-pale px-[23px] py-[13px] text-[13px] font-semibold text-accent transition hover:-translate-y-[3px] hover:bg-accent hover:text-white">Photography</div>
+                    <div class="rounded-[30px] border border-[#dfe6ff] bg-pale px-[23px] py-[13px] text-[13px] font-semibold text-accent transition hover:-translate-y-[3px] hover:bg-accent hover:text-white">Cooking</div>
+                    <div class="rounded-[30px] border border-[#dfe6ff] bg-pale px-[23px] py-[13px] text-[13px] font-semibold text-accent transition hover:-translate-y-[3px] hover:bg-accent hover:text-white">Creativity</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="scroll-mt-[90px] bg-soft py-[65px] min-[601px]:py-[90px]">
+            <div class="container mx-auto w-[90%] max-w-[1150px]">
+
+                <div class="mb-[35px] text-center min-[601px]:mb-[55px]">
+                    <p class="mb-3 text-[12px] font-bold tracking-[2px] text-[#7185c5]">MY LEARNING JOURNEY</p>
+                    <h2 class="font-display text-[30px] text-navy min-[601px]:text-[38px]">Practice <span class="text-accent">Projects</span></h2>
+                </div>
+
+                <div class="flex flex-col items-center justify-center gap-[25px] min-[601px]:flex-row min-[601px]:flex-wrap min-[601px]:items-stretch">
+
+                    <article class="w-full max-w-full flex-[1_1_280px] overflow-hidden rounded-[13px] border border-[#e8eaf0] bg-white shadow-[0_5px_20px_rgba(23,36,58,0.05)] transition hover:-translate-y-[5px] hover:shadow-[0_12px_28px_rgba(23,36,58,0.09)] min-[601px]:max-w-[350px]">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop" alt="Restaurant website practice project" class="h-[210px] w-full object-cover" loading="lazy">
+                        <div class="p-[25px]">
+                            <span class="text-[10px] font-bold tracking-[1px] text-accent">PRACTICE PROJECT</span>
+                            <h3 class="my-[10px] font-display text-[21px] text-navy">Restaurant Website</h3>
+                            <p class="text-[13px] leading-[1.8] text-muted">A restaurant website practice project created with HTML and CSS.</p>
+                        </div>
+                    </article>
+
+                    <article class="w-full max-w-full flex-[1_1_280px] overflow-hidden rounded-[13px] border border-[#e8eaf0] bg-white shadow-[0_5px_20px_rgba(23,36,58,0.05)] transition hover:-translate-y-[5px] hover:shadow-[0_12px_28px_rgba(23,36,58,0.09)] min-[601px]:max-w-[350px]">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&auto=format&fit=crop" alt="Personal portfolio practice project" class="h-[210px] w-full object-cover" loading="lazy">
+                        <div class="p-[25px]">
+                            <span class="text-[10px] font-bold tracking-[1px] text-accent">PRACTICE PROJECT</span>
+                            <h3 class="my-[10px] font-display text-[21px] text-navy">Personal Portfolio</h3>
+                            <p class="text-[13px] leading-[1.8] text-muted">A personal website designed to introduce skills and interests.</p>
+                        </div>
+                    </article>
+
+                    <article class="w-full max-w-full flex-[1_1_280px] overflow-hidden rounded-[13px] border border-[#e8eaf0] bg-white shadow-[0_5px_20px_rgba(23,36,58,0.05)] transition hover:-translate-y-[5px] hover:shadow-[0_12px_28px_rgba(23,36,58,0.09)] min-[601px]:max-w-[350px]">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop" alt="Business website practice project" class="h-[210px] w-full object-cover" loading="lazy">
+                        <div class="p-[25px]">
+                            <span class="text-[10px] font-bold tracking-[1px] text-accent">PRACTICE PROJECT</span>
+                            <h3 class="my-[10px] font-display text-[21px] text-navy">Business Website</h3>
+                            <p class="text-[13px] leading-[1.8] text-muted">A simple website concept for a small business.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="scroll-mt-[90px] bg-white py-[65px] min-[601px]:py-[90px]">
+            <div class="container mx-auto w-[90%] max-w-[1150px]">
+
+                <div class="mb-[35px] text-center min-[601px]:mb-[55px]">
+                    <p class="mb-3 text-[12px] font-bold tracking-[2px] text-[#7185c5]">GET IN TOUCH</p>
+                    <h2 class="font-display text-[30px] text-navy min-[601px]:text-[38px]">Contact <span class="text-accent">Me</span></h2>
+                </div>
+
+                <div class="flex flex-wrap items-stretch justify-between gap-[30px] rounded-[15px] border border-[#e8ecf5] bg-[#f8f9fd] p-[22px] min-[601px]:p-10">
+
+                    <div class="flex-[1_1_300px]">
+                        <h3 class="mb-[15px] font-display text-[23px] text-navy">Let's Connect</h3>
+                        <p class="mb-[18px] text-[14px] leading-[1.8] text-[#758198]">
+                            Have a question or an interesting idea? Feel free to contact me.
+                        </p>
+
+                        <div class="mt-[22px]">
+                            <strong class="text-[13px] text-accent">Email</strong>
+                            <p class="mb-[18px] text-[14px] text-[#758198]">
+                                <a href="mailto:s.poya2020@gmail.com" class="break-words text-[#536078] hover:text-accent">s.poya2020@gmail.com</a>
+                            </p>
+                        </div>
+
+                        <div class="mt-[22px]">
+                            <strong class="text-[13px] text-accent">Location</strong>
+                            <p class="mb-[18px] text-[14px] text-[#758198]">Afghanistan</p>
+                        </div>
+                    </div>
+
+                    <div class="flex-[1_1_250px] rounded-[12px] bg-pale p-[25px]">
+                        <h3 class="mb-[15px] font-display text-[23px] text-navy">Send Me an Email</h3>
+                        <p class="mb-[18px] text-[14px] leading-[1.8] text-[#758198]">
+                            Click the link below to contact me through your email application.
+                        </p>
+                        <a href="mailto:s.poya2020@gmail.com" class="mt-[5px] inline-block rounded-[7px] border border-accent bg-accent px-[25px] py-[13px] text-[14px] font-semibold text-white transition hover:-translate-y-[3px] hover:border-[#273c75] hover:bg-[#273c75]">
+                            Send Email
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-navy py-[30px]">
+        <div class="container mx-auto flex w-[90%] max-w-[1150px] flex-col items-center justify-center gap-5 text-center min-[601px]:flex-row min-[601px]:justify-between">
+
+            <a href="#top" class="font-display text-[30px] font-bold text-white">
+                Sadaf<span class="text-accent">.</span>
+            </a>
+
+            <p class="text-[12px] text-[#c1c9d8]">
+                Designed and created by Sadaf Poya Salehi.
+            </p>
+
+            <a href="#top" class="text-[13px] font-semibold text-white transition hover:text-[#aebfff]">
+                Back to Top
+            </a>
+
+        </div>
+    </footer>
+
+</body>
+</html>
